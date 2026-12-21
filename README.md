@@ -87,16 +87,16 @@ Sponsorship is entirely optional. Stars, feedback, and sharing are just as welco
 
 ## 💬 微信群 / WeChat community
 
-欢迎加入「Vincent 的 AI 交流群 7」，一起交流 AI 应用、编程和视频创作。
+如需加入 Vincent 的 AI 交流群，请先用微信扫描下方二维码，添加「宇宙常数」为好友，再由该账号邀请你进群，一起交流 AI 应用、编程和视频创作。
 
-Join “Vincent 的 AI 交流群 7” to chat about AI applications, coding, and video creation.
+To join Vincent’s AI community, scan the QR code below with WeChat and add “宇宙常数” as a contact. This account will then invite you to the group to chat about AI applications, coding, and video creation.
 
-<a href="assets/wechat-group.png?v=7-20261221"><img src="assets/wechat-group.png?v=7-20261221" alt="Vincent 的 AI 交流群 7 微信入群二维码 / Vincent’s AI WeChat community QR code" width="400"></a>
+<a href="assets/wechat-group.png?v=contact-eb806142"><img src="assets/wechat-group.png?v=contact-eb806142" alt="宇宙常数 微信添加好友二维码 / WeChat QR code to add 宇宙常数 as a contact" width="400"></a>
 
-用微信扫一扫加入。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
+这是添加好友的二维码，不是直接入群二维码。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 
-Scan with WeChat to join. On a phone, save the image, then open WeChat’s Scan feature and select it from your album.
+This QR code adds a contact; it does not join the group directly. On a phone, save the image, then open WeChat’s Scan feature and select it from your album.
 
-此二维码在 **2026-12-28 前**有效，以微信提示为准。若已失效，可[通过 X 联系 Vincent](https://x.com/VincentWei93)获取最新入群方式。
+如遇添加或入群问题，可[通过 X 联系 Vincent](https://x.com/VincentWei93)。
 
-This QR code is valid before **2026-12-28**, subject to WeChat’s notice. If it has expired, [contact Vincent on X](https://x.com/VincentWei93) for the latest way to join.
+If you have trouble adding the contact or joining the group, [contact Vincent on X](https://x.com/VincentWei93).
